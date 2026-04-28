@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-walnut: #2a1f14;
+  --color-parchment: #f5e6c8;
+  --color-moss: #6b8f71;
+  --color-amber: #e8a849;
+  --color-ink: #4d3928;
+  --color-paper-line: rgba(107, 143, 113, 0.18);
+  --font-display: "KaiTi", "STKaiti", "FangSong", serif;
+  --font-body: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+:root {
+  color: var(--color-walnut);
+  background:
+    radial-gradient(circle at top, rgba(232, 168, 73, 0.18), transparent 32%),
+    linear-gradient(180deg, #f8ecd4 0%, #ead7b4 100%);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+.result-mobile-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #9f7a4e transparent;
+}
+
+.result-mobile-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.result-mobile-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.result-mobile-scrollbar::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #9f7a4e;
+}
+
+.result-mobile-scrollbar::-webkit-scrollbar-button,
+.result-mobile-scrollbar::-webkit-scrollbar-button:single-button,
+.result-mobile-scrollbar::-webkit-scrollbar-button:start:decrement,
+.result-mobile-scrollbar::-webkit-scrollbar-button:end:increment,
+.result-mobile-scrollbar::-webkit-scrollbar-corner,
+.result-mobile-scrollbar::-webkit-resizer {
+  display: none;
+  width: 0;
+  height: 0;
+  background: transparent;
+}
